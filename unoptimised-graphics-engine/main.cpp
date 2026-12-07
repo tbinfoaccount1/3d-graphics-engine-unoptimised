@@ -105,6 +105,7 @@ void close()
 
 int main(int argc, char* argv[])
 {
+    benchmark.startLoading();
     int exitCode{ 0 };
 
 
@@ -137,6 +138,7 @@ int main(int argc, char* argv[])
     SDL_Event e;
     SDL_zero(e);
 
+    benchmark.stopLoading();
     benchmark.startMeasure();
     while (quit == false)
     {
